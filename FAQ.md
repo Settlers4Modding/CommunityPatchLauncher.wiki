@@ -51,5 +51,5 @@ Please use the Community Patch Launcher and select a Patch Version you like to u
 <details>
 <summary>9. I have other issues, suggestions or look for people to play with!</summary>
 <br>
-Please find our community here: https://discord.gg/Vhs3e5N
+Please find our community here: https://discord.gg/Vhs3e5N, [![Join the chat at https://discord.gg/Vhs3e5N](https://img.shields.io/discord/644571557276155905?color=%237289DA&label=LitZeYT&logo=discord&logoColor=white)](https://discord.gg/Vhs3e5N)
 </details>
