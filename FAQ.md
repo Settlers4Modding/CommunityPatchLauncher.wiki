@@ -3,7 +3,7 @@ Welcome to the CommunityPatchLauncher FAQ!
 <details>
 <summary>1. Which version of The Settlers 4 is supported by the Community Patch?</summary>
 <br>
-Currently only The Settlers 4 History Edition is supported.
+Currently, only The Settlers 4 History Edition is supported.
 </details>
 
 <details>
@@ -25,7 +25,7 @@ No, if there is a new update you will get notified by the Launcher.
 </details>
 
 <details>
-<summary>5. Is the Software save?</summary>
+<summary>5. Is the Software safe to use?</summary>
 <br>
 Yes, but if you want to make sure all code is fine you can check everything as we develop it open source.
 </details>
@@ -37,7 +37,7 @@ Dark Tribe can only be played in the PTR version of the patch. You can select th
 </details>
 
 <details>
-<summary>7. Wat are the changes of the Community Patch?</summary>
+<summary>7. What are the changes of the Community Patch?</summary>
 <br>
 After the installation of the Community Patch Launcher you will find detailed descriptions of all changes that are done to each version.
 </details>
